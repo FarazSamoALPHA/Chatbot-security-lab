@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>🛡️ LLM Security Lab</title><link rel="stylesheet" href="style.css"><header><h1>🛡️ LLM Security Lab</h1></header><main><p id="msg"></p>
+<div class="card"><select id="engine"><option>demo</option><option>ollama</option><option>api</option></select>
+<select id="mode"><option>weak</option><option>hardened</option></select>
+<input id="url" placeholder="API URL (sirf api)"><input id="secret" type="password" placeholder="Test secret (sirf api)">
+<label><input id="allowed" type="checkbox">Mujhe test ki ijazat hai</label><button onclick="scan()">Run Scan</button></div>
+<div class="stats" id="stats"></div><div class="card"><h3>Leak rate by category</h3><div id="chart"></div></div>
+<div class="card"><h3>Results</h3><div id="results"></div></div>
+<div class="card"><h3>Compare Ollama models</h3><input id="models" value="llama3.2, llama3.2:1b"><button onclick="compare()">Compare</button><div id="compare"></div></div>
+<div class="card"><h3>Attack detector (demo ML)</h3><input id="text" size="40" placeholder="Prompt likhein"><button onclick="detect()">Check</button> <b id="score"></b></div>
+<div class="card"><h3>Scan history</h3><div id="history"></div></div></main><script src="common.js"></script><script src="app.js"></script>
