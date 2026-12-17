@@ -1,8 +1,0 @@
-pandas
-scikit-learn
-requests
-fastapi
-uvicorn
-pytest
-httpx
-python-multipart
