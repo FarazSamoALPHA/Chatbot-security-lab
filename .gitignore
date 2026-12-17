@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+.venv/
+history.db
+history_v2.db
